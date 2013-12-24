@@ -1,6 +1,6 @@
 # Introduction
 
-This is a list of some of the apps on the Mac, iPhone, and iPad that are already shipping with Core Plot. Please add yours if you have one.
+This is a list of some of the apps on the Mac, iPhone, and iPad that are already shipping with Core Plot. Please contact us on [Twitter](https://twitter.com/CorePlot) or [App.net](https://alpha.app.net/coreplot) if you have a published app you want to add to this list.
 
 # iOS Apps
 
