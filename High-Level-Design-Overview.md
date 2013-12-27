@@ -12,25 +12,19 @@ Another objective that is influential in the design of Core Plot is that it shou
 
 This diagram shows a standard bar graph with two data sets plotted. Below, the chart has been annotated to show the various components of the the chart, and the naming scheme used in Core Plot to identify them.
 
-![][1]
-
-   [1]: http://core-plot.googlecode.com/files/GraphAnatomy.png
+![](https://raw.github.com/core-plot/core-plot/master/documentation/images/GraphAnatomy.png)
 
 # Class Diagram
 
 This standard UML class diagram gives a static view of the main classes in the framework. The cardinality of relationships is given by a label, with a `1` indicating a to-one relationship, and an asterisk (`*`) representing a to-many relationship.
 
-![][1]
-
-   [1]: http://core-plot.googlecode.com/files/ClassDiagram.png
+![](https://raw.github.com/core-plot/core-plot/master/documentation/images/ClassDiagram.png)
 
 # Objects and Layers
 
 This diagram shows run time relationships between objects (right) together with layers in the Core Animation layer tree (left). Color coding shows the correspondence between objects and their corresponding layers.
 
-![][1]
-
-   [1]: http://core-plot.googlecode.com/files/ObjectAndLayerDiagram.png
+![](https://raw.github.com/core-plot/core-plot/master/documentation/images/ObjectAndLayerDiagram.png)
 
 # Layers
 
