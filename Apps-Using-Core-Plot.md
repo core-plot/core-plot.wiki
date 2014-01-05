@@ -4,6 +4,7 @@ This is a list of some of the apps on the Mac, iPhone, and iPad that are already
 
 # iOS Apps
 
+  * [AltiFondo](http://www.altifondo.com): An iPad app for cyclists.
   * [myOSInfo](https://itunes.apple.com/us/app/myosinfo/id782633884): The myOSInfo Dashboard provides information about memory, storage, battery, and network usage critical to understanding not just HOW your device is performing but also WHY.
   * [Stocks+][1]: Stock portfolio tracking
   * [Rainspotting][2]: Personal precipitation prediction.
