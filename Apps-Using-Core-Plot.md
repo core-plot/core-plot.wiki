@@ -4,6 +4,7 @@ This is a list of some of the apps on the Mac, iPhone, and iPad that are already
 
 # iOS Apps
 
+  * [MyPosturePal](http://myposturepal.com): A computerized self-training auto-reminding app for creating perfect posture.
   * [iTIVA](https://itunes.apple.com/app/twitter/id635652167): iTIVA is a simulation program that provides information about distribution of drugs based on mathematical models.
   * [AltiFondo](http://www.altifondo.com): An iPad app for cyclists.
   * [myOSInfo](https://itunes.apple.com/us/app/myosinfo/id782633884): The myOSInfo Dashboard provides information about memory, storage, battery, and network usage critical to understanding not just HOW your device is performing but also WHY.
