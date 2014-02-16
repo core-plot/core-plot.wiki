@@ -217,7 +217,8 @@ This is a list of some of the apps on the Mac, iPhone, and iPad that are already
 
 # Mac Apps
 
-  * [Risk Engine][103]: Monte Carlo Analysis for iWork Numbers and Excel
+  * [bcAdmin](http://www.ecoobs.com/cnt-bcAdmin.html): bcAdmin offers a simple way to quickly analyse complex data sets.
+  * [Risk Engine][103]: Monte Carlo Analysis for iWork Numbers and Excel.
   * [MacHeliosSim][104]: Nuclear reaction calculator, and simulator for the HELIOS detector at Argonne National Lab.
   * [mPortfolio][105]: Stock Market portfolio tracking.
   * [Property Evaluator][106]: Real Estate Investment Analysis
