@@ -4,6 +4,8 @@ This is a list of some of the apps on the Mac, iPhone, and iPad that are already
 
 # iOS Apps
 
+  * [SmartHub](http://appstore.com/smarthub): *SmartHub* provides account management for utility and telecommunications customers.
+  * [DEC Connect](http://appstore.com/decconnect): *DEC Connect* provides account management for Delaware Electric Cooperative customers.
   * [PVOutput](https://itunes.apple.com/it/app/pvoutput/id740044895): For the monitoring of photovoltaic systems.
   * [MyPosturePal](http://myposturepal.com): A computerized self-training auto-reminding app for creating perfect posture.
   * [iTIVA](https://itunes.apple.com/app/twitter/id635652167): iTIVA is a simulation program that provides information about distribution of drugs based on mathematical models.
