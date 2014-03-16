@@ -30,7 +30,7 @@ Select your application target from under the "Targets" source list that appears
 
 Core Plot is built as a static library for iPhone, so you'll need to drag the `libCorePlot-CocoaTouch.a` static library from under the `CorePlot-CocoaTouch.xcodeproj` group to the "Link Binaries With Libraries" group within the application target's "Build Phases" group you were just in.
 
-You'll also need to point to the right header location.  Under your Build settings, set the Header Search Paths to the relative path from your application to the framework/ subdirectory within the Core Plot source tree.  Make sure to make this header search path recursive.  You need to add `-ObjC` to Other Linker Flags as well (as of Xcode 4.2, `-all_load` does not seem to be needed, but it may be required for older Xcode versions).
+You'll also need to point to the right header location.  Under your Build settings, set the Header Search Paths to the relative path from your application to the framework/ subdirectory within the Core Plot source tree.  Make sure to make this header search path recursive.  You need to add `-ObjC` to Other Linker Flags as well (as of Xcode 4.2, `-all_load` does not seem to be needed, but it may be required for older Xcode versions; it must be removed when using Xcode 5.1 or later).
 
 Core Plot is based on Core Animation, so if you haven't already, add the `QuartzCore` framework to your application project. Beginning with release 2.0, the `Accelerate` framework is also required.
 
@@ -58,4 +58,4 @@ You can also just copy the Core Plot library directly into your project in binar
 
 5. Add the `Accelerate` framework to the project (release 2.0 and later).
 
-6. Change your C/C++ Compiler in the project build settings to LLVM GCC 4.2 or LLVM 1.6.
+6. Change your C/C++ Compiler in the project build settings to the Xcode default.
