@@ -1,5 +1,3 @@
-Core Plot API changes between versions 1.x and 2.x
-
 The Core Plot API changed for version 2.0 in several ways that will require updates for client code written against the 1.x API. The following changes were made to simplify using Core Plot with Swift and to implement new Xcode 7 features that improve both Swift and Objective-C client code.
 
 - Changed all public properties and methods that take `NSDecimal` values to take `NSNumber` values instead. In some cases, the `NSDecimal` version of the method remains and a new version that takes `NSNumber` values was added.
