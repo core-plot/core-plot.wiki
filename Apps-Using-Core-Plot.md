@@ -1,6 +1,6 @@
 # Introduction
 
-This is a list of some of the apps on the Mac, iPhone, and iPad that are already shipping with Core Plot. Please contact us on [Twitter](https://twitter.com/CorePlot) or [App.net](https://alpha.app.net/coreplot) if you have a published app you want to add to this list.
+This is a list of some of the apps on the Mac, iPhone, iPad, and Apple TV that are already shipping with Core Plot. Please contact us on [Twitter](https://twitter.com/CorePlot) or [App.net](https://alpha.app.net/coreplot) if you have a published app you want to add to this list.
 
 # iOS Apps
 
@@ -117,6 +117,10 @@ and understand what it means for your calendar.
   * [GeoFrance +][100]: opendata (French only)
   * [Gym Genius][101]: Gym Genius gives you the tools you need to improve your lifts with every workout and get results.
   * [InDigestion][102]: InDigestion is an easy to use iOS app to generate in-silico digestions of proteins that are downloaded from the UniProt database.
+
+# Apple TV Apps
+
+  * [Server Density](https://www.serverdensity.com/appletv/): Apple TV server monitoring—display your dashboards on Apple TV.
 
    [1]: https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=568683068&mt=8
    [2]: http://itunes.apple.com/us/app/rainspotting-rain-outlook/id406959408?mt=8
