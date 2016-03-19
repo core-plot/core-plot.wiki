@@ -48,14 +48,16 @@ You can also just copy the Core Plot library directly into your project in binar
 
 2. Copy the Core Plot library to your Xcode project.
 
-3. Open your apps Target Build Settings, and for Other Linker Flags include this:
+3. Open your apps Target Build Settings, and for "Other Linker Flags" include this:
    ```
    -ObjC
    ```
    (the `-all_load` linker flag is required when building Core Plot with Xcode versions before 4.2)
 
-4. Add the `QuartzCore` framework to the project.
+4. Add the folder that holds the static library to the "Library Search Paths" build setting.
 
-5. Add the `Accelerate` framework to the project (release 2.0 and later).
+5. Add the `QuartzCore` framework to the project.
 
-6. Change your C/C++ Compiler in the project build settings to the Xcode default.
+6. Add the `Accelerate` framework to the project (release 2.0 and later).
+
+7. Change your C/C++ Compiler in the project build settings to the Xcode default.
