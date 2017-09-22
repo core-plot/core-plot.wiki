@@ -24,11 +24,11 @@ To import all of the Core Plot classes and data types, add the following to the 
 
 Because frameworks cannot be used in Cocoa Touch applications in the same way as on the Mac, the means of including Core Plot within an iPhone application are slightly different.  
 
-First, drag the `CorePlot-CocoaTouch.xcodeproj` file into your iOS application's Xcode project.  Show the project navigator in the left-hand list and click on your project.   
+First, drag the `CorePlot.xcodeproj` file into your iOS application's Xcode project.  Show the project navigator in the left-hand list and click on your project.   
 
 Select your application target from under the "Targets" source list that appears.  Click on the "Build Phases" tab and expand the "Target Dependencies" group.  Click on the plus button, select the `CorePlot-CocoaTouch` library, and click Add.  This should ensure that the Core Plot library will be built with your application.
 
-Core Plot is built as a static library for iPhone, so you'll need to drag the `libCorePlot-CocoaTouch.a` static library from under the `CorePlot-CocoaTouch.xcodeproj` group to the "Link Binaries With Libraries" group within the application target's "Build Phases" group you were just in.
+Core Plot is built as a static library for iPhone, so you'll need to drag the `libCorePlot-CocoaTouch.a` static library from under the `CorePlot.xcodeproj` group to the "Link Binaries With Libraries" group within the application target's "Build Phases" group you were just in.
 
 You'll also need to point to the right header location.  Under your Build settings, set the Header Search Paths to the relative path from your application to the framework/ subdirectory within the Core Plot source tree.  Make sure to make this header search path recursive.  You need to add `-ObjC` to Other Linker Flags as well (as of Xcode 4.2, `-all_load` does not seem to be needed, but it may be required for older Xcode versions; it must be removed when using Xcode 5.1 or later).
 
