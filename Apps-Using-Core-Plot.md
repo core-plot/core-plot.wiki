@@ -233,6 +233,7 @@ and understand what it means for your calendar.
 
 # Mac Apps
 
+  * [WordCounter](https://wordcounterapp.com): Get clarity about how you write, when, and where. Measure your productivity to write more.
   * [bcAdmin](http://www.ecoobs.com/cnt-bcAdmin.html): bcAdmin offers a simple way to quickly analyse complex data sets.
   * [Risk Engine][103]: Monte Carlo Analysis for iWork Numbers and Excel.
   * [MacHeliosSim][104]: Nuclear reaction calculator, and simulator for the HELIOS detector at Argonne National Lab.
